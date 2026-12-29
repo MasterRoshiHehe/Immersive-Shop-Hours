@@ -53,6 +53,14 @@ All hours are in `scripts\lib\immersive_shop_hours_settings.luau`, with an expla
 - `python3 tests/build.py all.luau && luau all.luau` runs the script against a stand-in for the game.
 - `tools/gen_shops.py` makes the list of places from VISE's catalogue.
 
+## Settings for mods by others
+
+The version is the one it is played with. Others may work too. Close the game before you change an `.ini`.
+
+| Mod | What happens | Settings |
+|---|---|---|
+| [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) (2.3.3, version Immersive) | That version sells its clothes in the game's own stores, so you can only buy them while the store is open. | To shop at any hour, change the hours or set `enabled = false` in `scripts\lib\immersive_shop_hours_settings.luau` |
+
 ## Works together with
 
 It works on its own. None of the mods below need it, and it needs none of them.
