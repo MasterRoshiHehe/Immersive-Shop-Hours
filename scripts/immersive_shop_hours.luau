@@ -1,5 +1,5 @@
 --!strict
--- Immersive Shop Hours 0.4.1: shops lock their doors, switch off their open signs and are empty outside opening hours.
+-- Immersive Shop Hours 0.4.2: shops lock their doors, switch off their open signs and are empty outside opening hours.
 --
 -- Settings: scripts\lib\immersive_shop_hours_settings.luau (or the phone's Mod Settings).
 -- Places:   scripts\lib\immersive_shop_hours_places.luau
@@ -800,7 +800,7 @@ vise.on_tick(function(dt: number)
 	end
 	if ready == nil then
 		ready = true
-		log(("0.4.1 ready, %d places"):format(#shops))
+		log(("0.4.2 ready, %d places"):format(#shops))
 	end
 	lived += dt
 	local began = clock()

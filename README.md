@@ -15,7 +15,7 @@ places on the list has its own hours.
 - **By place:** the beach strip opens and closes later, small towns and the countryside close earlier.
 - **By habit:** no two shops open and close at exactly the same minute.
 - **Bars and clubs** never close before 1:00. Some stay open until 7:00 to 9:00, and a few all night.
-- **Never closed:** gas stations and their shops, 24/7, diners and waffle houses, Pay 'n' Sprays, gyms, banks, garages, homes and motels.
+- **Never closed:** gas stations and their shops, 24/7, diners and waffle houses, Pay 'n' Sprays, gyms, banks, garages, homes, motels and bars inside hotels.
 - A closed shop near you is emptied: the neon OPEN sign goes off and guests and staff are gone until it opens. Nobody disappears while you can see them from close by.
 - It never locks you in, leaves everything alone during missions, and only takes off locks it put on itself.
 
@@ -41,7 +41,8 @@ All hours are in `scripts\lib\immersive_shop_hours_settings.luau`, with an expla
 
 ## Good to know
 
-- **State:** locking and unlocking works in game. The emptying of closed shops was changed in 0.4.1 and that version has not been played yet.
+- **State:** locking and unlocking works in game. The emptying of closed shops was changed in 0.4.1 and is not confirmed yet. New in 0.4.2 and
+  not played yet: hotels stay open.
 - A place without a door of its own, such as an open front or a stand, stays open.
 - Lights inside stay on, and so do signs that only one shop has.
 - Type and district come from the shop's name and place, so a shop can be sorted wrong. Please open an issue with its name.
@@ -75,7 +76,7 @@ It works on its own. None of the mods below need it, and it needs none of them.
 - [Immersive Hair Growth](https://github.com/MasterRoshiHehe/Immersive-Hair-Growth): hair that grows with time
 - [Immersive Gym Training](https://github.com/MasterRoshiHehe/Immersive-Gym-Training): each exercise trains its own muscles
 - [Immersive Needs](https://github.com/MasterRoshiHehe/Immersive-Needs): hunger and thirst
-- [Immersive Showers](https://github.com/MasterRoshiHehe/Immersive-Showers): a free camera in the shower, and a towel afterwards
+- [Immersive Showers](https://github.com/MasterRoshiHehe/Immersive-Showers): a free camera in the shower, her own spoken lines, and a towel afterwards
 - [Immersive Mod Wheel](https://github.com/MasterRoshiHehe/Immersive-Mod-Wheel): a MODS tab in the game's own wheel
 - [Immersive Skate](https://github.com/MasterRoshiHehe/Immersive-Skate): Skate 3 skateboarding, with the board as a weapon too
 - [Immersive OStim](https://github.com/MasterRoshiHehe/Immersive-OStimLeonida): OStimGTA with the game's own look and controls (adults only)

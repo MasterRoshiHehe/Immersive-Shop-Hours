@@ -85,6 +85,9 @@ def area(p):
     return k
 # Bars and clubs that never close (24), or close in the morning: name begins with, area, hour.
 # Every bar entry within 15 m belongs to the same place and keeps the same hour.
+# 0.4.2: a bar in a hotel shares the hotel's doors: it never closes (the Y Hotel is home in chapter 4).
+for p in Q:
+    if p[1] == 'hotelbar' and re.search(r'\bHotels?\b|Lobby', p[0]): p[1] = 'keep'
 LATE = [("Jack of Hearts", 'city', 24), ("NINE1NINE", 'city', 24), ("The Banana Hole", 'party', 24), ("Dunk's Bar", 'city', 24),
         ("VYB", 'party', 9), ("The Vault", 'city', 9), ("Acai Dreams", 'party', 8.5), ("Eris", 'city', 8), ("Janus Bar", 'party', 8),
         ("Trouble & Strife", 'city', 7.5), ("Voodoo Tiki", 'suburb', 7.5), ("Lucky Longhorn", 'suburb', 7), ("Delights Cabaret Bar", 'town', 7)]

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2
+
+- Bars inside hotels never close, so the doors of the hotel are no longer locked. Not played yet.
+
 ## 0.4.1
 
 First public version.
