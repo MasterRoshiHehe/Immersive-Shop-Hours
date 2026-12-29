@@ -1,0 +1,5 @@
+local T = require("vise_test")
+T.test("runs with a player at night", function()
+	T.fake("PLAYER::PLAYER_PED_ID", "h", 1)
+	T.fake("CLOCK::GET_CLOCK_HOURS", "i32", 23)
+	T.wait(3000) T.logged("immersive_shop_hours: 0.4.1 ready") end)
