@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.2
+
+- Closed shops give a tip, and you can try to break in, which can set off an alarm.
+- Fixes for doors and for people inside closed shops.
+- Not confirmed in play.
+
 ## 0.4.2
 
 - Bars inside hotels never close, so the doors of the hotel are no longer locked. Not played yet.
