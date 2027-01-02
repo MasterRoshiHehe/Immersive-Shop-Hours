@@ -17,6 +17,8 @@ places on the list has its own hours.
 - **Bars and clubs** never close before 1:00. Some stay open until 7:00 to 9:00, and a few all night.
 - **Never closed:** gas stations and their shops, 24/7, diners and waffle houses, Pay 'n' Sprays, gyms, banks, garages, homes, motels and bars inside hotels.
 - A closed shop near you is emptied: the neon OPEN sign goes off and guests and staff are gone until it opens. Nobody disappears while you can see them from close by.
+- **A tip** at a locked door says that the shop is closed, and its hours.
+- **Break in**: kick, lockpick or force a locked door. That can set off the shop's alarm.
 - It never locks you in, leaves everything alone during missions, and only takes off locks it put on itself.
 
 ## You need
@@ -24,7 +26,7 @@ places on the list has its own hours.
 | What | Version |
 |---|---|
 | Leonida, Xbox Series version, running on PC through a runtime | **1.0.2.1** |
-| [VISE](https://github.com/letilav0/VISE) | played on **1.2.1** |
+| [VISE](https://github.com/letilav0/VISE) | made for **1.2.6** (earlier versions played on 1.2.1) |
 
 ## Install
 
@@ -41,6 +43,7 @@ All hours are in `scripts\lib\immersive_shop_hours_settings.luau`, with an expla
 
 ## Good to know
 
+- 0.6.2 is not confirmed in play.
 - **State:** locking and unlocking works in game. The emptying of closed shops was changed in 0.4.1 and is not confirmed yet. New in 0.4.2 and
   not played yet: hotels stay open.
 - A place without a door of its own, such as an open front or a stand, stays open.
